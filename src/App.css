@@ -1,0 +1,89 @@
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  padding: 2rem 1rem;
+  line-height: 1.5;
+}
+
+/* Loading State Layout */
+h1 {
+  text-align: center;
+  font-weight: 500;
+  color: #6c757d;
+  margin-top: 4rem;
+}
+
+/* Main Container Grid */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+}
+
+/* Product Card Styling */
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  padding: 1.25rem;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+/* Product Image Wrapper & Image */
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain; /* Prevents watch images from getting awkwardly cropped */
+  background-color: #f1f3f5;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* Product Details */
+.card h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+  /* Multi-line truncation to keep cards uniform if titles are long */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  height: 2.4em; 
+}
+
+.card p {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #adb5bd;
+  margin-bottom: auto; /* Pushes the price cleanly to the bottom */
+  font-weight: 700;
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2b2d42;
+  margin-top: 1rem;
+}
